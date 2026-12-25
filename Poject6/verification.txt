@@ -1,0 +1,11 @@
+Three input documents, plus one unsupported TXT file
+Copied: 3, skipped: 0, errors: 0
+Seconds: 0.0240121
+Already exists: "10.12.1.pdf"
+Already exists: "2.01-1.docx"
+Already exists: "25.12-1.png"
+Copied: 0, skipped: 3, errors: 0
+Seconds: 0.0002411
+Copied: 0, skipped: 0, errors: 0
+Seconds: 7.06e-05
+Manual copying time: to be measured with the same files
